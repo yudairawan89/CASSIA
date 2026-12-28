@@ -1,0 +1,4 @@
+source,n,positive_reference_days,reference_fee,delta_fee,delta_violations,delta_relative_regret,delta_loss
+Taxi,60,8,8,0,0,0.000000000,0.000000000
+JFK,100,0,0,0,-1,-0.015482055,-0.037741027
+Britain,700,700,748,15,1,-0.092560379,-0.034975759
