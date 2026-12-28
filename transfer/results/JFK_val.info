@@ -1,0 +1,2 @@
+site,group,n_train,n,dim,first,last,choice,path,upper_count,upper_gain,world_checks
+JFK_val,JFK,179,60,5,2013-07-01,2013-08-31,G620,0,0,0,74880
